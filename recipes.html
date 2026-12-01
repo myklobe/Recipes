@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Collection</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0 auto;
+            padding: 20px;
+            max-width: 900px;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 10px;
+        }
+        h1 {
+            color: #8b4513; /* Earth tone for recipes */
+        }
+        h2 {
+            color: #5e442c;
+            margin-top: 30px;
+            border-left: 5px solid #d2b48c;
+            padding-left: 10px;
+        }
+        .toc {
+            background-color: #fff8e1; /* Light yellow background for TOC */
+            border: 1px solid #e6e6e6;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+        }
+        .toc h3 {
+            color: #8b4513;
+            margin-top: 0;
+        }
+        .toc ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .toc li a {
+            color: #007bff;
+            text-decoration: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        .toc li a:hover {
+            background-color: #d2b48c;
+            color: #333;
+        }
+        .recipe-section {
+            background-color: #ffffff;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+        .recipe-section strong {
+            display: block;
+            margin-top: 15px;
+            font-size: 1.1em;
+            color: #6f4e37;
+        }
+        ol, ul {
+            padding-left: 25px;
+        }
+        ol li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🍽️ Recipe Collection</h1>
+        <p>A curated selection of my favorite meals.</p>
+    </header>
+
+    <!-- Table of Contents -->
+    <div class="toc">
+        <h3>Table of Contents</h3>
+        <ul>
+            <li><a href="#bread-maker-bread">Bread Maker Bread</a></li>
+            <li><a href="#bread-maker-cinnamon-bread">Bread Maker Cinnamon Bread</a></li>
+            <li><a href="#apricot-chicken">Apricot-Glazed Chicken</a></li>
+            <li><a href="#honey-garlic-chicken">Baked Honey Garlic Chicken</a></li>
+            <li><a href="#turkey-meatballs">Baked Turkey Meatballs</a></li>
+            <li><a href="#tilapia-mustard">Broiled Tilapia with Mustard-Chive Sauce</a></li>
+            <li><a href="#cheddar-potatoes">Cheddar Potatoes au Gratin With Ham</a></li>
+            <li><a href="#citrus-chicken">Citrus Chicken</a></li>
+            <li><a href="#green-beans">Green Beans Almondine</a></li>
+            <li><a href="#ground-beef-broccoli">Ground Beef and Broccoli</a></li>
+            <li><a href="#stuffed-turkey-peppers">Ground Turkey Stuffed Peppers</a></li>
+            <li><a href="#greek-turkey-burgers">Healthy Greek Turkey Burgers</a></li>
+            <li><a href="#tzatziki-sauce">Healthy Tzatziki Sauce Recipe</a></li>
+            <li><a href="#herbed-chicken">Herbed Stuffed Chicken Breasts</a></li>
+            <li><a href="#lemon-tilapia">Lemon Garlic Tilapia</a></li>
+            <li><a href="#lemon-grilled-chicken">Lemon-Grilled Chicken Breasts</a></li>
+            <li><a href="#lemon-tahini-couscous">Lemon-Tahini Couscous with Chicken & Vegetables</a></li>
+            <li><a href="#greek-turkey-burgers-big">My Big Fat Greek Burgers</a></li>
+            <li><a href="#meatball-nirvana">Meatball Nirvana</a></li>
+            <li><a href="#oven-roasted-potatoes">Oven Roasted Potatoes</a></li>
+            <li><a href="#shepherds-pie-southwest">Southwest Shepherd's Pie</a></li>
+            <li><a href="#spicy-burgers">Spicy Burgers</a></li>
+            <li><a href="#chipotle-turkey">Spicy Chipotle Turkey Burgers</a></li>
+            <li><a href="#traditional-shepherds-pie">Shepherd's Pie</a></li>
+            <li><a href="#sweet-sour-rice-bowl">Sweet and Sour Chicken Rice Bowl</a></li>
+            <li><a href="#sweet-sour-chicken">Sweet and Sour Chicken</a></li>
+            <li><a href="#chicken-bacon-wraps">Sweet Chicken Bacon Wraps</a></li>
+            <li><a href="#raspberry-trifle">Easy Raspberry Trifle</a></li>
+            <li><a href="#chicken-tamale-casserole">Chicken Tamale Casserole</a></li>
+            <li><a href="#stuffed-wrapped-chicken">Stuffed and Wrapped Chicken Breast</a></li>
+            <li><a href="#stuffed-poblano">Stuffed Poblano Peppers</a></li>
+            <li><a href="#sweet-sour-couscous-peppers">Sweet and Sour Couscous-Stuffed Peppers</a></li>
+        </ul>
+    </div>
+
+    <!-- RECIPE 1: Bread Maker Bread Recipe -->
+    <div class="recipe-section" id="bread-maker-bread">
+        <h2>The Best Bread Maker Bread</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1-1/2 cups lukewarm water</li>
+            <li>2 tbsp extra virgin olive oil</li>
+            <li>2 tbsp maple syrup</li>
+            <li>2 cups all purpose flour (or whole wheat flour)</li>
+            <li>2 cups bread flour</li>
+            <li>1-1/2 tsp salt</li>
+            <li>1-1/2 tsp instant yeast</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Add liquids to the bread maker first</li>
+            <li>Layer flour on top</li>
+            <li>Place yeast and salt on top of flour</li>
+            <li>Run entire cycle in bread maker</li>
+            <li>Let cool for 10 minutes before slicing</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 1: Bread Maker Cinnamon Bread Recipe -->
+    <div class="recipe-section" id="bread-maker-cinnamon-bread">
+        <h2>Bread Maker Cinnamon Bread</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1 cup milk</li>
+            <li>1/2 cup butter</li>
+            <li>1 egg</li>
+            <li>3 cups bread flour</li>
+            <li>1/2 cup sugar</li>
+            <li>1/2 tsp salt</li>
+            <li>1-1/4 tsp cinnamon</li>
+            <li>2 tsp yeast</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Add liquids to the bread maker first</li>
+            <li>Layer flour on top</li>
+            <li>Place yeast and salt on top of flour</li>
+            <li>Run entire cycle in bread maker</li>
+            <li>Let cool for 10 minutes before slicing</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 1: Apricot-Glazed Chicken -->
+    <div class="recipe-section" id="apricot-chicken">
+        <h2>Apricot-Glazed Chicken with Spring Vegetables</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1 1/2 pounds chicken breasts (about 4), skinless, boneless</li>
+            <li>3 tablespoons apricot preserves</li>
+            <li>4 scallions, chopped</li>
+            <li>4 teaspoons dijon mustard</li>
+            <li>1 tablespoon chopped fresh tarragon</li>
+            <li>1 teaspoon finely grated lemon zest</li>
+            <li>1 bunch asparagus (about 1 pound), ends trimmed, cut into 2-inch pieces</li>
+            <li>4 carrots, cut into 1/2-inch pieces</li>
+            <li>12 ounces snow peas, trimmed (about 2 1/2 cups)</li>
+            <li>1 tablespoon extra-virgin olive oil</li>
+            <li>2 tablespoons unsalted butter</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Cut each chicken breast into 4 or 5 large chunks; season with salt and pepper.</li>
+            <li>Heat a large nonstick skillet over medium-high heat. Add the olive oil. Add the chicken and cook, turning, until browned on all sides and almost
+cooked through (4 to 6 minutes). Remove to a plate.</li>
+            <li>Add 1 tablespoon butter to the skillet and reduce the heat to medium. Add the carrots and 1/2 cup water. Cover and simmer until the carrots are
+crisp-tender (3 to 4 minutes). Uncover and increase the heat to medium high. Cook until the water evaporates (1 minute).</li>
+            <li>Reduce the heat to medium and melt the remaining 1 tablespoon butter in the skillet. Add the asparagus, snow peas and 1/4 teaspoon salt. Cover and
+cook until the vegetables are crisp-tender (about 3 minutes).</li>
+            <li>Return the chicken to the skillet along with the apricot preserves, mustard, scallions, tarragon and lemon zest. Simmer, tossing, until the
+preserves are melted and the chicken and vegetables are glazed; season with salt and pepper.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 2: Baked Honey Garlic Chicken -->
+    <div class="recipe-section" id="honey-garlic-chicken">
+        <h2>Baked Honey Garlic Chicken Recipe</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1-1/2 lbs chicken breasts boneless, skinless, diced into 1 inch cubes</li>
+            <li>1/3 cup honey</li>
+            <li>3-1/2 tbsp soy sauce</li>
+            <li>1/3 cup water, divided</li>
+            <li>1-1/2 tbsp garlic minced</li>
+            <li>1 tsp ginger finely peeled and minced</li>
+            <li>2-1/2 tsp cornstarch</li>
+            <li>1-1/2 tsp olive oil</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Preheat oven to 400 degrees F. Line a rimmed 18x13-inch baking sheet with parchment paper, set aside.</li>
+            <li>In a bowl, whisk eggs until well blended. Pour panko bread crumbs into a separate shallow dish.</li>
+            <li>Dip chicken pieces in egg, work in batches of about 6 pieces at a time, then transfer to panko and toss to coat each piece.</li>
+            <li>Transfer to the baking sheet laying them in a single layer. Repeat until all of the chicken has been coated.</li>
+            <li>Bake chicken in the preheated oven for about 14 to 18 minutes until the chicken has cooked through, the center of larger pieces should register 165
+on an instant-read thermometer.</li>
+            <li>While the chicken is baking, prepare the honey garlic sauce. Add 1 tablespoon of the water to a small bowl. Add in cornstarch and whisk until
+smooth, mix in the remaining water then set aside.</li>
+            <li>Heat oil in a small saucepan over medium heat. Add garlic and ginger and saute for about 30 seconds, just until lightly golden to remove the harsh
+bite. Remove pan from heat.</li>
+            <li>Add in honey and soy sauce and whisk water-cornstarch mixture once more and pour into pan.</li>
+            <li>Return pan to heat, bring mixture to a boil then allow to boil for about 30 seconds to 1 minute until thickened. Remove from heat, cover to keep
+warm until chicken is done.</li>
+            <li>Toss chicken with the sauce just immediately before serving and sprinkle with green onions and sesame seeds. Serve with rice or cauliflower rice if
+desired.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 3: Baked Turkey Meatballs -->
+    <div class="recipe-section" id="turkey-meatballs">
+        <h2>Baked Turkey Meatballs</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1 lb ground turkey</li>
+            <li>1/2 cup ricotta cheese</li>
+            <li>6 cloves garlic, minced, divided</li>
+            <li>1/4 cup freshly grated Parmesan, plus more for garnish</li>
+            <li>1/4 cup freshly chopped parsley, plus more for garnish</li>
+            <li>1 large egg, beaten</li>
+            <li>1 tsp dried oregano</li>
+            <li>1/2 tsp crushed red pepper flakes</li>
+            <li>1 (28-oz.) can crushed tomatoes</li>
+            <li>1 tsp granulated sugar</li>
+            <li>3 tbsp. extra-virgin olive oil, divided</li>
+            <li>Kosher salt</li>
+            <li>Freshly ground black pepper</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li><strong>Make meatballs:</strong> Preheat oven to 425 degrees F. Line a large baking sheet with foil and rub with 2 tablespoons oil. In a large
+bowl, add turkey, ricotta, 3 cloves garlic, Parmesan, parsley, and beaten egg, and season with salt and pepper. Mix until just combined.</li>
+            <li>Form into 16 meatballs, then place on prepared pan and bake until golden and firm to the touch (20 to 25 minutes).</li>
+            <li><strong>Make sauce:</strong> In a large pot over medium heat, heat remaining tablespoon oil. Add remaining 3 cloves garlic, oregano, and crushed
+red pepper flakes and cook until fragrant (1 minute). Add crushed tomatoes and sugar. Season with salt and pepper. Bring to a boil, then reduce heat and simmer for
+20 minutes.</li>
+            <li>Add cooked meatballs to sauce and continue to simmer for another 10 minutes. Serve warm with more Parmesan and parsley.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 4: Broiled Tilapia with Mustard-Chive Sauce -->
+    <div class="recipe-section" id="tilapia-mustard">
+        <h2>Broiled Tilapia with Mustard-Chive Sauce</h2>
+        <strong>Ingredients</strong>
+        <p><strong>Fish:</strong></p>
+        <ul>
+            <li>4 (5 to 6-ounce) tilapia fillets</li>
+            <li>Extra-virgin olive oil, for drizzling</li>
+            <li>Kosher salt</li>
+            <li>Freshly ground black pepper</li>
+            <li>Vegetable oil cooking spray</li>
+        </ul>
+        <p><strong>Sauce:</strong></p>
+        <ul>
+            <li>1/4 cup lemon juice (from 1 large lemon)</li>
+            <li>1/4 cup plain, full-fat Greek yogurt</li>
+            <li>2 tablespoons chopped fresh chives</li>
+            <li>1 teaspoon Dijon mustard</li>
+            <li>Kosher salt</li>
+            <li>Freshly ground black pepper</li>
+            <li>2 teaspoons agave nectar or honey</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li><strong>For the fish:</strong> Preheat a broiler. Spray a small baking sheet or glass baking dish with vegetable oil cooking spray. Set aside.</li>
+            <li>Drizzle the tilapia fillets on both sides with olive oil and season with salt and pepper. Arrange the fillets in a single layer on the prepared
+baking sheet and broil until cooked through and the flesh flakes easily with a fork (about 6 to 8 minutes). Set aside to cool slightly.</li>
+            <li><strong>For the sauce:</strong> In a small bowl, mix together the yogurt, agave nectar, and mustard until smooth. Whisk in the lemon juice and
+chives. Season with salt and pepper, to taste.</li>
+            <li>Transfer the tilapia to a serving platter and drizzle with the sauce.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 5: Cheddar Potatoes au Gratin With Ham -->
+    <div class="recipe-section" id="cheddar-potatoes">
+        <h2>Cheddar Potatoes au Gratin With Ham</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>8 ounces shredded sharp Cheddar cheese (about 2 cups), divided</li>
+            <li>4 cups diced potatoes</li>
+            <li>2 cups diced cooked ham</li>
+            <li>1 tablespoon chopped fresh parsley</li>
+            <li>1 cup soft fresh bread crumbs</li>
+            <li>2 cloves garlic, halved</li>
+            <li>1/3 cup flour</li>
+            <li>6 tablespoons butter, divided</li>
+            <li>1/4 cup finely chopped onion</li>
+            <li>2 cups milk</li>
+            <li>Salt</li>
+            <li>Pepper</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Preheat oven to 350 degrees F. Lightly grease a 2-quart baking dish or spray with nonstick cooking spray.</li>
+            <li>In a medium saucepan, cover the potatoes with water and add about 1 teaspoon salt. Bring to a boil. Cover and boil gently for about 10 minutes, or
+until just fork tender. Drain.</li>
+            <li>In a large saucepan or skillet over medium-low heat, melt 4 tablespoons of butter. Add the garlic and cook for about 1 minute. Remove the garlic
+and discard. Add onion and cook, stirring, just until onion is softened. Add the flour and cook, stirring, until well blended and bubbly. Add the milk and cook,
+stirring, until thickened. Add the ham and 6 ounces of the cheese (about 1 1/2 cups). Cook, stirring, until cheese is melted. Stir in the parsley. Gently stir in
+the potatoes until well coated with the cheese mixture. Turn into a 2-quart baking dish and sprinkle with the reserved 2 ounces of shredded cheese.</li>
+            <li>Melt the remaining 2 tablespoons of butter and toss with the bread crumbs. Sprinkle evenly over the casserole. Bake for 25 to 30 minutes or until
+browned and bubbly.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 6: Citrus Chicken -->
+    <div class="recipe-section" id="citrus-chicken">
+        <h2>Citrus Chicken</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1 cup instant brown rice</li>
+            <li>1/4 cup fresh lemon juice OR 1/4 cup jarred lime juice</li>
+            <li>1/2 cup plain, fat-free yogurt</li>
+            <li>3 clove fresh garlic (minced) OR 3 tsp. jarred, minced garlic</li>
+            <li>1/4 tsp pepper</li>
+            <li>1/2 tsp ground ginger</li>
+            <li>1/2 tsp ground cumin</li>
+            <li>1/2 tsp paprika</li>
+            <li>1 lb boneless, skinless chicken breasts or tenderloins</li>
+            <li>1/2 tsp turmeric</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Preheat oven to 400 degrees.</li>
+            <li>Place chicken in a 9x9 baking dish and pierce chicken pieces with a fork all over.</li>
+            <li>In a small bowl, whisk together lemon juice, yogurt, garlic, cumin, paprika, turmeric, ginger and pepper.</li>
+            <li>Add mixture to chicken, turning to coat, let stand 20 minutes (or refrigerate overnight).</li>
+            <li>Bake for 15 minutes, turn chicken and bake 15 minutes more.</li>
+            <li>While chicken bakes prepare rice to package Instructions.</li>
+            <li>Serve chicken over rice.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 7: Green Beans Almondine -->
+    <div class="recipe-section" id="green-beans">
+        <h2>Green Beans Almondine</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1 lb green beans about 4 cups, trimmed</li>
+            <li>2 tablespoons olive oil</li>
+            <li>1/2 teaspoon pepper</li>
+            <li>1/2 teaspoon salt</li>
+            <li>1 tablespoon garlic minced</li>
+            <li>1/4 cup slivered almonds</li>
+            <li>2 tablespoons water</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Heat olive oil in pan on the stove at medium high heat. Add garlic and sauté for 1 minute until fragrant/slightly translucent. Add green beans,
+salt + pepper to the pan.</li>
+            <li>Sauté green beans and garlic for 1-2 minutes. Add water. Cover and steam on low heat for 5 minutes, stirring occasionally.</li>
+            <li>Remove cover, add almonds, and sauté for an additional 1-2 minutes until liquid has evaporated from the pan.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 8: Ground Beef and Broccoli -->
+    <div class="recipe-section" id="ground-beef-broccoli">
+        <h2>Ground Beef and Broccoli</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1 pound lean ground beef</li>
+            <li>1-1/2 cups low-sodium beef broth</li>
+            <li>3 tablespoons oyster sauce</li>
+            <li>1 teaspoon rice vinegar</li>
+            <li>1/2 teaspoon garlic powder</li>
+            <li>1/4 teaspoon crushed red pepper flakes</li>
+            <li>2 cloves garlic, minced</li>
+            <li>1 tablespoon fresh minced/grated ginger, OR 1 teaspoon ground ginger</li>
+            <li>2 tablespoons cornstarch</li>
+            <li>2 tablespoons cool water</li>
+            <li>1 (12-ounce) bag frozen broccoli florets</li>
+            <li>2 tablespoons low-sodium soy sauce</li>
+            <li>1 tablespoon honey</li>
+            <li>1/2 teaspoon toasted sesame oil, optional</li>
+            <li>Cooked rice or noodles, for serving</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Set a large skillet, sauté pan, or Dutch oven over medium-high heat. Add the ground beef and cook until no longer pink, breaking apart and stirring
+as the meat cooks.</li>
+            <li>While the beef is cooking, combine the beef broth, oyster sauce, soy sauce, honey, rice vinegar, garlic powder, and red pepper flakes in a bowl or
+large measuring cup; set aside.</li>
+            <li>After the beef is cooked, push it to the edges of the pan, add the garlic and ginger in the center, and stir for a minute or two until fragrant.
+Drain the grease from the pan. Add the sauce and the broccoli to the pan; stir to combine. Bring to a boil then reduce to a simmer. Cook for several minutes (using
+the cooking time on the package of frozen broccoli as a guide) and stir occasionally until the broccoli is cooked to your desired tenderness.</li>
+            <li>In a small bowl, use a fork to whisk the cornstarch into the water until dissolved. Slowly pour the cornstarch slurry into the pan while stirring
+the beef and broccoli. Bring to a boil and cook for a minute or two, stirring occasionally, until the sauce is thickened. Stir in the sesame oil, if using, and
+serve hot over rice or noodles.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 9: Ground Turkey Stuffed Peppers -->
+    <div class="recipe-section" id="stuffed-turkey-peppers">
+        <h2>Ground Turkey Stuffed Peppers</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1 cup cooked rice</li>
+            <li>1/4 cup garlic powder</li>
+            <li>1/4 teaspoon onion powder</li>
+            <li>1 (15 ounce) can tomato sauce</li>
+            <li>1 lb ground turkey</li>
+            <li>1/2 cup finely diced onion</li>
+            <li>2 tablespoons olive oil, divided</li>
+            <li>1 teaspoon Italian seasoning</li>
+            <li>1/2 teaspoon sugar</li>
+            <li>1/4 teaspoon salt</li>
+            <li>1/4 teaspoon pepper</li>
+            <li>1 cup shredded sharp cheddar cheese, divided</li>
+            <li>1 cup shredded Monterey Jack cheese, divided</li>
+            <li>4 sweet bell peppers, any color</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Preheat oven to 350 degrees F.</li>
+            <li>Cut bell peppers in half lengthwise, discarding seeds and membranes. Place peppers, cut side up, in a microwave-safe 13x9-inch baking dish. Add 2
+tablespoons of water to the dish. Lightly cover with parchment paper. Microwave until peppers begin to soften (about 3 minutes). Drain any excess liquid.</li>
+            <li>Heat 1 tablespoon of olive oil in a large skillet or Dutch oven over medium-high heat. Add the turkey and onion; cook until the meat is no longer
+pink. Drain off fat. Stir in cooked rice, tomato sauce, Italian seasoning, sugar, garlic powder, onion powder, salt and pepper. Add 1/2 cup of cheddar and 1/2 cup
+of Monterey Jack.</li>
+            <li>Season the inside of each pepper with salt and pepper. Stuff peppers with turkey mixture and drizzle with 1 tablespoon of olive oil. Cover with
+foil.</li>
+            <li>Bake until tender and heated through (about 35 minutes). Uncover, sprinkle with remaining 1/2 cup of cheddar and remaining 1/2 cup of Monterey
+Jack. Bake until cheese is melted (about 10 more minutes). Serve warm.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 10: Healthy Greek Turkey Burgers with Tzatziki -->
+    <div class="recipe-section" id="greek-turkey-burgers">
+        <h2>Healthy Greek Turkey Burgers with Tzatziki</h2>
+        <strong>Ingredients</strong>
+        <p><strong>Burger Ingredients:</strong></p>
+        <ul>
+            <li>1/2 tsp dried oregano</li>
+            <li>1/2 tsp salt</li>
+            <li>1/2 tsp pepper</li>
+            <li>1/4 red onion, diced small</li>
+            <li>1 1/4 pounds lean ground turkey breast</li>
+            <li>1 cup fresh spinach, chopped small</li>
+            <li>1/4 cup crumbled feta cheese</li>
+            <li>2 teaspoons olive oil</li>
+            <li>1 tablespoon chopped fresh dill, or 1 tsp dried</li>
+        </ul>
+        <p><strong>Tzatziki Sauce Ingredients:</strong></p>
+        <ul>
+            <li>2 cloves garlic, minced</li>
+            <li>1/8 tsp salt</li>
+            <li>1/2 cup nonfat Greek style yogurt</li>
+            <li>2 teaspoons olive oil</li>
+            <li>2 teaspoons fresh lemon juice</li>
+            <li>1 teaspoon chopped fresh dill leaves</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li><strong>For the sauce:</strong> In a small bowl, stir together the yogurt, oil, lemon juice, garlic, dill, and salt and pepper.</li>
+            <li><strong>For the burgers:</strong> Heat 2 teaspoons of oil in a nonstick skillet over medium-high heat. Add the onion and cook until soft and
+translucent (about 3 minutes). Add the spinach and cook until wilted (about 1 minute). Remove the pan from the heat. Add the feta cheese, dill and 1/4 teaspoon
+black pepper and stir to combine.</li>
+            <li>Divide the turkey into 4 equal sized rounds. Make 2 equal sized patties out of each round (8 patties total). Put 2 tablespoons of the spinach-feta
+mixture onto half of the patties. Top with remaining patties working the turkey around the edges to seal burgers closed. Season the burgers on both sides with the
+salt and remaining 1/4 teaspoon pepper.</li>
+            <li>Spray a nonstick grill pan with cooking spray and heat over medium-high heat, or prepare the grill. Grill the patties until cooked through (about 5
+minutes per side).</li>
+            <li>To serve, place a burger on the bottom half of each bun, top with about 2 tablespoons of yogurt sauce, then 2 or 3 cucumber slices and a lettuce
+leaf. Top with the other half of the bun and serve.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 11: Healthy Tzatziki Sauce Recipe -->
+    <div class="recipe-section" id="tzatziki-sauce">
+        <h2>Healthy Tzatziki Sauce Recipe</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1/4 tsp pepper</li>
+            <li>1 tsp salt</li>
+            <li>2 cloves minced garlic</li>
+            <li>1 cup english cucumber, deseeded + diced very small</li>
+            <li>1/3 cup lemon juice</li>
+            <li>1/2 cup fresh chopped dill</li>
+            <li>2 cups plain Greek yogurt (2% is recommended)</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Place diced cucumber with a sprinkle of salt in a bowl and let sit for 10 minutes to release any extra moisture.</li>
+            <li>Meanwhile, mix together yogurt, lemon juice, dill, garlic, salt and pepper.</li>
+            <li>Drain cucumber, then add it in and stir to combine. Taste and add any additional salt or pepper.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 12: Herbed Stuffed Chicken Breasts -->
+    <div class="recipe-section" id="herbed-chicken">
+        <h2>Herbed Stuffed Chicken Breasts</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1/4 teaspoon freshly ground black pepper</li>
+            <li>1/4 teaspoon salt</li>
+            <li>2 ounces Canadian bacon, finely chopped</li>
+            <li>1/2 teaspoon chopped fresh rosemary</li>
+            <li>4 (6-ounce) skinless, boneless chicken breasts</li>
+            <li>Cooking spray</li>
+            <li>Goat cheese, 1/4 cup (2 ounces)</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Preheat oven to 400 degrees.</li>
+            <li>Combine goat cheese, rosemary, and Canadian bacon in a small bowl. Cut a horizontal slit through thickest portion of each chicken breast half to
+form a pocket. Stuff about 3 tablespoons cheese mixture into each pocket; close opening with a wooden pick. Sprinkle chicken evenly with salt and pepper.</li>
+            <li>Heat a large cast-iron skillet over medium-high heat. Coat pan with cooking spray. Add chicken to pan; cook 4 minutes. Turn chicken over; place pan
+in oven. Bake at 400 degrees for 25 minutes or until chicken is done. Let stand 5 minutes. Discard wooden picks. Cut chicken diagonally into 1/2-inch-thick slices.
+Serve with pan juices.</li>
+            <li><strong>Roasted asparagus:</strong> Combine 1/4 teaspoon salt, 1/4 teaspoon freshly ground black pepper, and 1 pound trimmed asparagus on a
+jelly-roll pan coated with cooking spray; toss gently. Bake at 400 degrees for 10 minutes or until asparagus is crisp-tender. Place asparagus in a large bowl; toss
+with 1 tablespoon butter and 1 tablespoon chopped fresh chives. Complete the meal with a sliced baguette and a glass of crisp white wine.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 13: Lemon Garlic Tilapia -->
+    <div class="recipe-section" id="lemon-tilapia">
+        <h2>Lemon Garlic Tilapia</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1 clove garlic, finely chopped</li>
+            <li>3 tablespoons fresh lemon juice</li>
+            <li>1 tablespoon butter, melted</li>
+            <li>1 teaspoon dried parsley flakes</li>
+            <li>4 tilapia fillets</li>
+            <li>Pepper to taste</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Preheat oven to 375 degrees F (190 degrees C). Spray a baking dish with non-stick cooking spray.</li>
+            <li>Rinse tilapia fillets under cool water, and pat dry with paper towels.</li>
+            <li>Place fillets in baking dish. Pour lemon juice over fillets, then drizzle butter on top. Sprinkle with garlic, parsley, and pepper.</li>
+            <li>Bake in preheated oven until the fish is white and flakes when pulled apart with a fork (about 30 minutes).</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 14: Lemon-Grilled Chicken Breasts -->
+    <div class="recipe-section" id="lemon-grilled-chicken">
+        <h2>Lemon-Grilled Chicken Breasts</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1/2 teaspoon kosher salt</li>
+            <li>1/2 teaspoon freshly ground black pepper</li>
+            <li>3 tablespoons fresh lemon juice</li>
+            <li>2 tablespoons extra virgin olive oil</li>
+            <li>2 garlic cloves, minced</li>
+            <li>7 (6-ounce) skinless, boneless chicken breast halves</li>
+            <li>Cooking spray</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Prepare grill to medium-high heat.</li>
+            <li>Combine lemon juice, olive oil, garlic, salt, and pepper in a large zip-top plastic bag; seal. Marinate chicken in refrigerator 30 minutes, turning
+occasionally. Remove chicken from bag; discard marinade. Sprinkle chicken evenly with salt and pepper.</li>
+            <li>Place chicken on grill rack coated with cooking spray; grill 6 minutes on each side or until done.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 15: Lemon-Tahini Couscous with Chicken & Vegetables -->
+    <div class="recipe-section" id="lemon-tahini-couscous">
+        <h2>Lemon-Tahini Couscous with Chicken & Vegetables</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1 cup whole-wheat pearl couscous</li>
+            <li>12 ounces cooked chicken breast, chopped (about 2 1/2 cups)</li>
+            <li>1/4 cup crumbled reduced-fat feta cheese</li>
+            <li>1/4 cup toasted sliced almonds</li>
+            <li>1 tablespoon chopped fresh parsley</li>
+            <li>1 lemon, cut into wedges (Optional)</li>
+            <li>1/4 cup coleslaw mix (half of a 12- to 14-oz. package)</li>
+            <li>4 cups baby spinach (half of a 5-oz. bag)</li>
+            <li>1/2 medium red bell pepper, chopped</li>
+            <li>2 tablespoons olive oil, divided</li>
+            <li>1 clove garlic, minced</li>
+            <li>2 teaspoons lemon zest</li>
+            <li>2 tablespoons lemon juice</li>
+            <li>1/4 cup tahini</li>
+            <li>1/4 cup water</li>
+            <li>1/4 teaspoon crushed red pepper</li>
+            <li>1/2 teaspoon ground pepper</li>
+            <li>1/2 teaspoon salt</li>
+            <li>2 cups sliced mushrooms (half of a 10-oz. package)</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Cook couscous in a medium saucepan according to package directions. Fluff with a fork and set aside.</li>
+            <li>Meanwhile, whisk tahini, water, lemon juice, 1 Tbsp. oil, salt, pepper, and crushed red pepper in a small bowl until well blended; set aside.</li>
+            <li>Heat the remaining 1 Tbsp. oil in a large nonstick skillet over medium-high heat. Add garlic and cook until fragrant (about 30 seconds). Add
+mushrooms and bell pepper; cook until the mushrooms release their liquid (about 3 minutes).</li>
+            <li>Stir in coleslaw mix and spinach; continue cooking, stirring, until the spinach wilts (about 2 minutes). Stir in chicken, the couscous, and the
+tahini sauce; cook until heated through (2 to 4 minutes).</li>
+            <li>Sprinkle with almonds, feta, parsley, and lemon zest. Serve with lemon wedges, if desired.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 16: My Big Fat Greek Burgers -->
+    <div class="recipe-section" id="greek-turkey-burgers-big">
+        <h2>My Big Fat Greek Burgers</h2>
+        <strong>Ingredients</strong>
+        <p><strong>Burger Ingredients:</strong></p>
+        <ul>
+            <li>1/8 teaspoon salt</li>
+            <li>2 teaspoons olive oil</li>
+            <li>1/2 small onion, chopped</li>
+            <li>1/4 cup crumbled feta cheese</li>
+            <li>2 cups lightly packed baby spinach leaves, coarsely chopped</li>
+            <li>1 tablespoon chopped fresh dill, or 1 tsp dried</li>
+            <li>1/2 teaspoon freshly ground black pepper</li>
+            <li>1 1/4 pounds lean ground turkey breast</li>
+            <li>1/4 teaspoon salt</li>
+            <li>4 whole-wheat burger buns</li>
+            <li>1/4 English cucumber, thinly sliced</li>
+        </ul>
+        <p><strong>Yogurt Sauce:</strong></p>
+        <ul>
+            <li>1/2 cup nonfat Greek style yogurt</li>
+            <li>2 teaspoons olive oil</li>
+            <li>2 teaspoons fresh lemon juice</li>
+            <li>1 clove garlic, minced</li>
+            <li>1 teaspoon chopped fresh dill leaves</li>
+            <li>1/8 teaspoon salt</li>
+            <li>Pinch freshly ground black pepper</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li><strong>For the sauce:</strong> In a small bowl, stir together the yogurt, oil, lemon juice, garlic, dill, and salt and pepper.</li>
+            <li>Heat 2 teaspoons of oil in a nonstick skillet over medium-high heat. Add the onion and cook until soft and translucent (about 3 minutes). Add the
+spinach and cook until wilted (about 1 minute). Remove the pan from the heat. Add the feta cheese, dill and 1/4 teaspoon black pepper and stir to combine.</li>
+            <li>Divide the turkey into 4 equal sized rounds. Make 2 equal sized patties out of each round (8 patties total). Put 2 tablespoons of the spinach-feta
+mixture onto half of the patties. Top with remaining patties working the turkey around the edges to seal burgers closed. Season the burgers on both sides with the
+salt and remaining 1/4 teaspoon pepper.</li>
+            <li>Spray a nonstick grill pan with cooking spray and heat over medium-high heat, or prepare the grill. Grill the patties until cooked through (about 5
+minutes per side).</li>
+            <li>To serve, place a burger on the bottom half of each bun, top with about 2 tablespoons of yogurt sauce, then 2 or 3 cucumber slices and a lettuce
+leaf. Top with the other half of the bun and serve.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 17: Meatball Nirvana -->
+    <div class="recipe-section" id="meatball-nirvana">
+        <h2>Meatball Nirvana</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1/3 cup skim milk</li>
+            <li>1 dash hot pepper sauce (such as Frank's RedHot), or to taste</li>
+            <li>1/2 cup seasoned bread crumbs</li>
+            <li>1 pound extra lean ground beef</li>
+            <li>1 small onion, diced</li>
+            <li>1/2 teaspoon garlic salt</li>
+            <li>3/4 teaspoon dried oregano</li>
+            <li>3/4 teaspoon crushed red pepper flakes</li>
+            <li>1 1/2 teaspoons Italian seasoning</li>
+            <li>1/2 teaspoon sea salt</li>
+            <li>1/2 teaspoon pepper</li>
+            <li>1/2 teaspoon onion</li>
+            <li>1/2 teaspoon garlic</li>
+            <li>1/2 teaspoon salt</li>
+            <li>1/2 teaspoon pepper</li>
+            <li>1 1/2 tablespoons Worcestershire sauce</li>
+            <li>1/4 cup grated Parmesan cheese</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Preheat an oven to 400 degrees F (200 degrees C).</li>
+            <li>Place the beef into a mixing bowl, and season with salt, onion, garlic salt, Italian seasoning, oregano, red pepper flakes, hot pepper sauce, and
+Worcestershire sauce; mix well. Add the milk, Parmesan cheese, and bread crumbs. Mix until evenly blended, then form into 1 1/2-inch meatballs, and place onto a
+baking sheet.</li>
+            <li>Bake in the preheated oven until no longer pink in the center (20 to 25 minutes).</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 18: Oven Roasted Potatoes -->
+    <div class="recipe-section" id="oven-roasted-potatoes">
+        <h2>Oven Roasted Potatoes</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>4 cups russet potatoes, cubed in small (approx. 1/2 inch) pieces</li>
+            <li>1/2 teaspoon garlic powder</li>
+            <li>1/2 teaspoon onion powder</li>
+            <li>1/2 teaspoon pepper</li>
+            <li>1/2 teaspoon salt</li>
+            <li>2 tablespoons olive oil</li>
+        </ul>
+        <strong>Directions</strong>
+        <p><strong>Sheet Pan Instructions</strong></p>
+        <ol>
+            <li>Preheat oven to 450 degrees F. Line a cookie sheet with parchment paper or a silpat baking sheet.</li>
+            <li>In a bowl, toss together chopped potatoes, olive oil + spices. Make sure all pieces are evenly coated.</li>
+            <li>Spread out potatoes on lined baking sheet.</li>
+            <li>Bake for 20 minutes and stir potatoes to make sure sides are getting evenly coated. Bake for additional 20 minutes until potatoes are browned.</li>
+        </ol>
+        <p><strong>Air Fryer Instructions</strong></p>
+        <ol>
+            <li><em>IMPORTANT NOTE</em> FOR AIR FRYER: USE 1/2 THE AMOUNT OF OIL (1 tablespoon).</li>
+            <li>In a bowl, toss together chopped potatoes, olive oil + spices. Make sure all pieces are evenly coated.</li>
+            <li>Air Fry at 400 degrees for 20 - 25 minutes. If your air fryer has a basket, remove it at 10 minutes, shake, and return to cooking. Check after 20
+minutes to make sure they don't burn!</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 19: Southwest Shepherd's Pie with Mashed Cauliflower Cheddar & Bacon -->
+    <div class="recipe-section" id="shepherds-pie-southwest">
+        <h2>Southwest Shepherd's Pie with Mashed Cauliflower Cheddar & Bacon</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1 tbsp chili powder</li>
+            <li>2 cloves garlic, minced</li>
+            <li>1/4 cup corn kernels, fresh, frozen, or canned</li>
+            <li>1 tablespoon jalapeño, minced</li>
+            <li>1 lb ground turkey</li>
+            <li>1 (14.5 oz.) can fire-roasted diced tomatoes, drained</li>
+            <li>2 tablespoons extra-virgin olive oil</li>
+            <li>1 medium yellow onion, chopped</li>
+            <li>Kosher salt</li>
+            <li>Freshly ground black pepper</li>
+            <li>2 green onions, sliced, greens and whites separated</li>
+            <li>1 (20 oz.) bag Green Giant Mashed Cauliflower Cheddar & Bacon, cooked according to package directions</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Preheat oven to 425 degrees F. In a skillet over medium heat, heat olive oil. Cook onion and red pepper until slightly softened (5 minutes). Add
+jalapeño and garlic and cook until fragrant (2 minutes more).</li>
+            <li>Add ground turkey and sauté until cooked through (6 to 8 minutes). Season with salt, pepper, and chili powder. Stir in tomatoes and corn and let
+simmer until liquid is slightly reduced (5 minutes).</li>
+            <li>In a large bowl, mix cooked Green Giant Mashed Cauliflower Cheddar & Bacon with the white parts of the green onion. Spread cauliflower mash over
+turkey mixture and smooth top.</li>
+            <li>Bake until mashed cauliflower begins to turn golden (20 minutes).</li>
+            <li>Garnish with darker ends of the green onion.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 20: Spicy Burgers -->
+    <div class="recipe-section" id="spicy-burgers">
+        <h2>Spicy Burgers</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>2 tablespoons chopped fresh cilantro</li>
+            <li>2 fresh habanero peppers, seeded and minced (optional)</li>
+            <li>2 pounds ground beef</li>
+            <li>2 teaspoons minced garlic</li>
+            <li>1 small fresh poblano chile pepper, seeded and minced</li>
+            <li>2 teaspoons crushed red pepper flakes</li>
+            <li>1 teaspoon ground cumin</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Preheat grill for high heat.</li>
+            <li>In a large bowl, mix together the beef, garlic, jalapeno peppers, poblano pepper, habanero pepper, red pepper flakes, cilantro, and cumin. Form
+into burger patties.</li>
+            <li>Lightly oil the grill grate. Place burgers on grill, and cook for 5 minutes per side, or until well done.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 21: Spicy Chipotle Turkey Burgers -->
+    <div class="recipe-section" id="chipotle-turkey">
+        <h2>Spicy Chipotle Turkey Burgers</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1/4 teaspoon black pepper</li>
+            <li>1 teaspoon garlic powder</li>
+            <li>1 teaspoon onion powder</li>
+            <li>1 teaspoon seasoned salt</li>
+            <li>1 pound ground turkey</li>
+            <li>1/2 cup finely chopped onion</li>
+            <li>2 tablespoons chopped fresh cilantro</li>
+            <li>1 chipotle chile in adobo sauce, finely chopped</li>
+            <li>4 slices mozzarella cheese</li>
+            <li>4 hamburger buns, split and toasted</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Preheat an outdoor grill for medium-high heat, and lightly oil grate. Place the ground turkey, onion, cilantro, chipotle chile pepper, garlic
+powder, onion powder, seasoned salt, and black pepper in a mixing bowl; mix well. Form into 4 patties.</li>
+            <li>Cook the hamburgers on the preheated grill until the turkey is no longer pink in the center (about 4 minutes per side). Place the mozzarella slices
+on the patties 2 minutes before they are ready. Serve on the toasted buns.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 22: Shepherd's Pie (Traditional) -->
+    <div class="recipe-section" id="traditional-shepherds-pie">
+        <h2>Shepherd's Pie</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1 tablespoon butter</li>
+            <li>1 tablespoon finely chopped onion</li>
+            <li>1/4 cup shredded Cheddar cheese</li>
+            <li>5 carrots, chopped</li>
+            <li>1 tablespoon vegetable oil</li>
+            <li>1 onion, chopped</li>
+            <li>1 pound lean ground beef</li>
+            <li>2 tablespoons all-purpose flour</li>
+            <li>3/4 cup beef broth</li>
+            <li>1 tablespoon ketchup</li>
+            <li>Salt and pepper to taste</li>
+            <li>4 large potatoes, peeled and cubed</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Bring a large pot of salted water to a boil. Add potatoes and cook until tender but still firm (about 15 minutes). Drain and mash. Mix in butter,
+finely chopped onion and 1/4 cup shredded cheese. Season with salt and pepper to taste; set aside.</li>
+            <li>Bring a large pot of salted water to a boil. Add carrots and cook until tender but still firm (about 15 minutes). Drain, mash and set aside.</li>
+            <li>Preheat oven to 375 degrees F (190 degrees C.).</li>
+            <li>Heat oil in a large frying pan. Add onion and cook until clear. Add ground beef and cook until well browned. Pour off excess fat, then stir in
+flour and cook 1 minute. Add ketchup and beef broth. Bring to a boil, reduce heat and simmer for 5 minutes.</li>
+            <li>Spread the ground beef in an even layer on the bottom of a 2 quart casserole dish. Next, spread a layer of mashed carrots. Top with the mashed
+potato mixture and sprinkle with remaining shredded cheese.</li>
+            <li>Bake in the preheated oven for 20 minutes, or until golden brown.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 23: Sweet and Sour Chicken Rice Bowl -->
+    <div class="recipe-section" id="sweet-sour-rice-bowl">
+        <h2>Sweet and Sour Chicken Rice Bowl</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1 cup chicken bone broth</li>
+            <li>1 cup diced bell peppers (optional)</li>
+            <li>1/2 cup diced pineapple (optional)</li>
+            <li>1/2 cup diced white onion (optional)</li>
+            <li>24oz chicken breast (2 chicken breasts)</li>
+            <li>3/4 cup white rice (Dry)</li>
+            <li>Garlic salt</li>
+            <li>Sesame seeds (optional)</li>
+            <p><strong>Sauce:</strong></p>
+            <ul>
+                <li>1/2 cup chicken bone broth</li>
+                <li>2 Tbsps ketchup (No Sugar Added)</li>
+                <li>2 Tbsps soy sauce</li>
+                <li>1 Tbsp corn starch (Mixed With Water)</li>
+                <li>1/4 cup light brown sugar</li>
+                <li>3 Tbsps rice vinegar</li>
+            </ul>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Dice chicken breasts into 1 inch cubes.</li>
+            <li>Mix chicken, garlic salt, and cornstarch into a mixing bowl until chicken is covered.</li>
+            <li>Place chicken in Air Fryer, spray the chicken with Pam.</li>
+            <li>Air Fry at 400 degrees for (check air fryer).</li>
+            <li>Put rice and broth into a pot and cook (see rice cooking times).</li>
+            <li><strong>Sauce:</strong> In another bowl, mix soy sauce, brown sugar, ketchup, rice wine vinegar, cornstarch with water, and broth.</li>
+            <li>Start with the veggies. Cook for a few minutes in a skillet, add sauce once veggies are cooked.</li>
+            <li>Add chicken to the veggies and sauce, mix.</li>
+            <li>Serve over rice.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 24: Sweet and Sour Chicken -->
+    <div class="recipe-section" id="sweet-sour-chicken">
+        <h2>Sweet and Sour Chicken</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1/2 cup chopped green pepper</li>
+            <li>1 cup canned pineapple chunks, drained with 1/2 cup reserved juice/ a little more juice</li>
+            <li>2 tablespoons vegetable oil</li>
+            <li>3 tablespoons light brown sugar</li>
+            <li>3 tablespoons rice wine vinegar</li>
+            <li>2 boneless chicken breasts, sliced into strips</li>
+            <li>4 teaspoons cornstarch, mixed with 4 teaspoons water</li>
+            <li>1/4 cup chicken stock</li>
+            <li>Salt and pepper</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>In a large non-stick skillet, heat oil over medium high heat. Season chicken strips and add to pan. Brown chicken and remove to plate.</li>
+            <li>Add red and green peppers and cook for 1 minute.</li>
+            <li>Stir in pineapple chunks, juice, sugar, vinegar and chicken stock and bring to a simmer. Simmer until sauce begins to reduce.</li>
+            <li>Stir in cornstarch mixture and bring liquid to a simmer. Stir in chicken strips and cook for 5 minutes.</li>
+            <li>Serve over rice.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 25: Sweet Chicken Bacon Wraps -->
+    <div class="recipe-section" id="chicken-bacon-wraps">
+        <h2>Sweet Chicken Bacon Wraps</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>2/3 cup firmly packed brown sugar</li>
+            <li>2 tablespoons chili powder</li>
+            <li>1 1/4 pounds boneless, skinless chicken breasts (about 4 breasts)</li>
+            <li>1 (1-pound) package sliced bacon</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Preheat oven to 350 degrees F.</li>
+            <li>Cut chicken breasts into 1-inch cubes. Cut each bacon slice into thirds. Wrap each chicken cube with bacon and secure with a wooden pick.</li>
+            <li>Stir together brown sugar and chili powder. Dredge wrapped chicken in mixture.</li>
+            <li>Coat a rack and broiler pan with nonstick cooking spray. Place chicken wrap on rack in broiler pan. Bake 350 for 30 to 35 minutes or until bacon is
+crisp.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 26: Easy Raspberry Trifle -->
+    <div class="recipe-section" id="raspberry-trifle">
+        <h2>Easy Raspberry Trifle</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1 box Betty Crocker white angel food cake mix</li>
+            <li>1 box (8-serving size) sugar-free raspberry-flavored gelatin</li>
+            <li>2 containers (6 oz each) Yoplait Original red raspberry yogurt</li>
+            <li>2 cups boiling water</li>
+            <li>2 cups frozen sweetened raspberries, thawed</li>
+            <li>1 1/4 cups cold water</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Move oven rack to lowest position. Heat oven to 350 degrees F.</li>
+            <li>In extra-large glass or metal bowl, beat cake mix and cold water on low speed (30 seconds); beat on medium speed (1 minute). Pour into ungreased
+10-inch angel food (tube) cake pan. Do not use fluted tube cake pan or 9-inch angel food (tube) cake pan.</li>
+            <li>Bake 37 to 47 minutes or until top is dark golden brown and cracks feel very dry and not sticky. Do not underbake.</li>
+            <li>Immediately turn pan upside down onto glass bottle until cake is completely cool (about 1 hour). Run knife around edges; remove from pan. Tear cake
+into about 3/4-inch pieces.</li>
+            <li>Pour boiling water on gelatin in large bowl; stir until gelatin is dissolved. Add raspberries. (Reserve some raspberries for garnish.)</li>
+            <li>Refrigerate gelatin mixture about 15 minutes or until thickened but not set.</li>
+            <li>Layer half each of the cake pieces, gelatin mixture and yogurt in 3-quart glass bowl; repeat. Garnish with reserved raspberries. Refrigerate at
+least 2 hours until firm.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 27: Chicken Tamale Casserole -->
+    <div class="recipe-section" id="chicken-tamale-casserole">
+        <h2>Chicken Tamale Casserole</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1 (4-ounce) can chopped green chiles, drained</li>
+            <li>1 cup (4 ounces) pre shredded 4-cheese Mexican blend cheese, divided</li>
+            <li>1/3 cup fat-free milk</li>
+            <li>1/8 teaspoon ground red pepper</li>
+            <li>1 teaspoon ground cumin</li>
+            <li>2 cups shredded cooked chicken breast</li>
+            <li>1 (10-ounce) can red enchilada sauce (such as Old El Paso)</li>
+            <li>1 (14 3/4-ounce) can cream-style corn</li>
+            <li>1/2 cup fat-free sour cream</li>
+            <li>1 (8.5-ounce) box corn muffin mix (such as Martha White)</li>
+            <li>Cooking spray</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Preheat oven to 400 degrees.</li>
+            <li>Combine 1/4 cup cheese and the next 7 ingredients (through chiles) in a large bowl, stirring just until moist. Pour mixture into a 13x9-inch baking
+dish coated with cooking spray.</li>
+            <li>Bake at 400 degrees for 15 minutes or until set. Pierce entire surface liberally with a fork; pour enchilada sauce over top. Top with chicken;
+sprinkle with remaining 3/4 cup cheese.</li>
+            <li>Bake at 400 degrees for 15 minutes or until cheese melts. Remove from oven; let stand 5 minutes. Cut into 8 pieces; top each serving with 1
+tablespoon sour cream.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 28: Stuffed and Wrapped Chicken Breast -->
+    <div class="recipe-section" id="stuffed-wrapped-chicken">
+        <h2>Stuffed and Wrapped Chicken Breast</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>4 skinless, boneless chicken breast halves</li>
+            <li>8 slices bacon</li>
+            <li>1/4 cup chopped red bell pepper</li>
+            <li>6 ounces cream cheese, softened</li>
+            <li>4 green onions, chopped</li>
+            <li>1 teaspoon garlic powder</li>
+            <li>1 teaspoon salt</li>
+            <li>1/2 teaspoon pepper</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Preheat oven to 350 degrees F (175 degrees C). Lightly grease a small baking dish.</li>
+            <li>Place the bacon in a large, deep skillet. Cook over medium-high heat until the grease has mostly rendered, but the bacon is still very soft (about
+3 minutes). Remove, and pat dry with paper towels; set aside.</li>
+            <li>Stir together the cream cheese, green onions, bell pepper, garlic powder, salt, and pepper in a bowl until combined. Divide this mixture onto each
+chicken breast. Fold the breasts in half, and wrap with 2 slices of bacon. Secure with toothpicks as needed. Place into the prepared baking dish.</li>
+            <li>Bake in the preheated oven until the chicken is no longer pink in the thickest part (30 to 35 minutes). Remove the toothpicks before serving.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 29: Stuffed Poblano Peppers -->
+    <div class="recipe-section" id="stuffed-poblano">
+        <h2>Stuffed Poblano Peppers</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1 15-oz can black beans, rinsed and drained</li>
+            <li>1/2 cup corn kernels</li>
+            <li>1 16-oz jar salsa</li>
+            <li>3 oz cotija cheese, crumbled</li>
+            <li>4 oz sharp cheddar cheese, shredded</li>
+            <li>6 poblano peppers</li>
+            <li>1/2 cup finely diced onion</li>
+            <li>4 cloves garlic, minced</li>
+            <li>2 teaspoon chili powder</li>
+            <li>1 teaspoon dried oregano</li>
+            <li>3/4 teaspoon ground black pepper</li>
+            <li>3/4 teaspoon ground cumin</li>
+            <li>1/2 teaspoon salt</li>
+            <li>1 lb ground turkey</li>
+            <li>1/4 cup chopped cilantro</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Slice each poblano pepper in half lengthwise. Discard the seeds and trim away the white pith. Place each poblano half on a large rimmed baking
+sheet skin side down. Highly recommended to wear disposable gloves when handling peppers.</li>
+            <li>Add ground turkey to a large skillet set over medium heat. Break turkey up into crumbles and cook for 5-6 minutes before adding the diced onion and
+minced garlic. Meanwhile preheat oven to 350 degrees F.</li>
+            <li>Cook for an additional 3-4 minutes, or until everything is browned and the turkey is fully cooked (no longer pink). Sprinkle chili powder, oregano,
+cumin, black pepper, and salt over top and stir until the turkey is coated evenly.</li>
+            <li>Stir in the black beans, corn, and salsa and stir to combine. Let everything cook for another 1-2 minutes.</li>
+            <li>Remove the skillet from the heat and stir in the chopped cilantro and crumbled cotija cheese.</li>
+            <li>Spoon filling into each seeded poblano pepper half, situating them side-by-side on the baking sheet.</li>
+            <li>Bake for 35-40 minutes, then remove the baking sheet from the oven. Sprinkle shredded cheddar over top of each poblano, then return to the oven to
+bake for an additional 10 minutes, or until the cheese is melted then serve.</li>
+        </ol>
+    </div>
+
+    <!-- RECIPE 30: Sweet and Sour Couscous-Stuffed Peppers -->
+    <div class="recipe-section" id="sweet-sour-couscous-peppers">
+        <h2>Sweet and Sour Couscous-Stuffed Peppers</h2>
+        <strong>Ingredients</strong>
+        <ul>
+            <li>1/3 cup chopped fresh parsley, dill or a combination</li>
+            <li>2 medium carrots, cut into chunks</li>
+            <li>2 stalks celery, cut into chunks</li>
+            <li>1 large shallot, cut into chunks</li>
+            <li>1/2 pound lean ground beef</li>
+            <li>2 tablespoons plus 4 teaspoons tomato paste</li>
+            <li>3/4 cup grated asiago cheese</li>
+            <li>2 tablespoons red wine vinegar</li>
+            <li>Kosher salt</li>
+            <li>4 red, yellow, orange or green bell peppers or a mix of colors, halved lengthwise and seeded</li>
+            <li>1/2 cup whole wheat couscous</li>
+            <li>1/3 cup golden raisins</li>
+            <li>1-1/2 tablespoons olive oil</li>
+        </ul>
+        <strong>Directions</strong>
+        <ol>
+            <li>Preheat the oven to 450 degrees F. Pulse the carrots, celery and shallots in a food processor until coarsely chopped.</li>
+            <li>Heat 1 tablespoon of the olive oil in a large nonstick skillet over medium high. Add the chopped vegetables and cook, stirring frequently, until
+light golden and soft (8 to 10 minutes). (Add a splash of water if the mixture begins to stick.) Add the ground beef and 4 teaspoons of the tomato paste and cook,
+breaking the mixture up with a wooden spoon, until browned (about 4 minutes). Add 1/2 cup water, the parsley, raisins, 1 tablespoon of the vinegar and 3/4 teaspoon
+salt. Bring to a simmer and cook until most of the water is absorbed and the mixture gets saucy (about 1 minute). Let cool slightly.</li>
+            <li>Meanwhile, toss the pepper halves with the remaining 1/2 tablespoon oil in a microwave-safe bowl. Cover with plastic wrap and microwave until the
+peppers are pliable (10 to 12 minutes). Carefully uncover the bowl and pour out any liquid that has accumulated.</li>
+            <li>Stir the couscous into the beef mixture. Whisk together the remaining 2 tablespoons tomato paste, 1 tablespoon vinegar and 3/4 cup water in the
+bottom of a large baking dish.</li>
+            <li>Carefully transfer the peppers to the baking dish cut-side up and fill each pepper with the couscous mixture. Sprinkle with the cheese. Cover with
+foil and bake until the peppers are tender and the stuffing is hot (20 to 25 minutes). Serve warm or at room temperature drizzled with the tomato cooking
+liquid.</li>
+        </ol>
+    </div>
+
+</body>
+</html>
