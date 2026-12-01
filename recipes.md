@@ -3,6 +3,8 @@
 This collection features a variety of main dishes, sides, and dessert recipes. Use the Table of Contents below to navigate.
 
 ## 📜 Table of Contents
+* [Bread Maker Bread](#The-best-bread-maker-bread)
+* [Bread Maker Cinnamon Bread](#Bread-maker-cinnamon-bread)
 * [Apricot-Glazed Chicken with Spring Vegetables](#apricot-glazed-chicken-with-spring-vegetables)
 * [Baked Honey Garlic Chicken Recipe](#baked-honey-garlic-chicken-recipe)
 * [Baked Turkey Meatballs](#baked-turkey-meatballs)
@@ -42,7 +44,6 @@ Spaghetti](#turkey-meatballs-with-quick-and-spicy-tomato-sauce-and-whole-wheat-s
 * [Zesty Grilled Tilapia](#zesty-grilled-tilapia)
 * [Easy Raspberry Trifle](#easy-raspberry-trifle)
 * [Chicken Tamale Casserole](#chicken-tamale-casserole)
-* [Bread Maker Bread]
 
 ***
 
