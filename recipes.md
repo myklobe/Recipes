@@ -55,6 +55,7 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 * 2 cups bread flour
 * 1-1/2 tsp salt
 * 1-1/2 tsp instant yeast
+
 **Directions**
 1. Add liquids to the bread maker first
 2. Layer flour on top
@@ -72,6 +73,7 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 * 1/2 tsp salt
 * 1-1/4 tsp cinnamon
 * 2 tsp yeast
+
 **Directions**
 1. Add liquids to the bread maker first
 2. Layer flour on top
@@ -92,6 +94,7 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 * 12 ounces snow peas, trimmed (about 2 1/2 cups)
 * 1 tablespoon extra-virgin olive oil
 * 2 tablespoons unsalted butter
+
 **Directions**
 1. Cut each chicken breast into 4 or 5 large chunks; season with salt and pepper.
 2. Heat a large nonstick skillet over medium-high heat. Add the olive oil. Add the chicken and cook, turning, until browned on all sides and
