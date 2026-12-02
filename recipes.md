@@ -27,7 +27,7 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 * [Pineapple Grilled Chicken](#-pineapple-grilled-chicken)
 * [Roasted Broccoli and Walnuts](#-roasted-broccoli-and-walnuts)
 * [Shepherd's Pie](#-shepherds-pie)
-* [Shepherd's Pie with Mashed Cauliflower Cheddar & Bacon](#-southwest-shepherd's-pie-with-mashed-cauliflower-cheddar--bacon)
+* [Shepherd's Pie with Mashed Cauliflower Cheddar & Bacon](#-southwest-shepherds-pie-with-mashed-cauliflower-cheddar--bacon)
 * [Spicy Burgers](#-spicy-burgers)
 * [Spicy Chipotle Turkey Burgers](#-spicy-chipotle-turkey-burgers)
 * [Stuffed and Wrapped Chicken Breast](#-stuffed-and-wrapped-chicken-breast)
@@ -49,12 +49,12 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 ## 🍞 The Best Bread Maker Bread
 **Ingredients**
 * 1-1/2 cups lukewarm water
-* 2 tbsp extra virgin olive oil
-* 2 tbsp maple syrup
+* 2 tablespoons extra virgin olive oil
+* 2 tablespoons maple syrup
 * 2 cups all purpose flour (or whole wheat flour)
 * 2 cups bread flour
-* 1-1/2 tsp salt
-* 1-1/2 tsp instant yeast
+* 1-1/2 teaspoons salt
+* 1-1/2 teaspoons instant yeast
 
 **Directions**
 1. Add liquids to the bread maker first
@@ -70,9 +70,9 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 * 1 egg
 * 3 cups bread flour
 * 1/2 cup sugar
-* 1/2 tsp salt
-* 1-1/4 tsp cinnamon
-* 2 tsp yeast
+* 1/2 teaspoon salt
+* 1-1/4 teaspoons cinnamon
+* 2 teaspoon yeast
 
 **Directions**
 1. Add liquids to the bread maker first
@@ -83,7 +83,7 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 
 ## 🍗 Apricot-Glazed Chicken with Spring Vegetables
 **Ingredients**
-* 1 1/2 pounds chicken breasts (about 4), skinless, boneless
+* 1-1/2 pounds chicken breasts (about 4), skinless, boneless
 * 3 tablespoons apricot preserves
 * 4 scallions, chopped
 * 4 teaspoons dijon mustard
@@ -106,12 +106,12 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 **Ingredients**
 * 1-1/2 lbs chicken breasts boneless, skinless, diced into 1 inch cubes
 * 1/3 cup honey
-* 3-1/2 tbsp soy sauce
+* 3-1/2 tablespoons soy sauce
 * 1/3 cup water, divided
-* 1-1/2 tbsp garlic minced
-* 1 tsp ginger finely peeled and minced
-* 2-1/2 tsp cornstarch
-* 1-1/2 tsp olive oil
+* 1-1/2 tablespoons garlic minced
+* 1 teaspoon ginger finely peeled and minced
+* 2-1/2 teaspoons cornstarch
+* 1-1/2 teaspoons olive oil
 
 **Directions**
 1. Preheat oven to 400 degrees F. Line a rimmed 18x13-inch baking sheet with parchment paper, set aside.
@@ -134,11 +134,11 @@ rice if desired.
 * 1/4 cup freshly grated Parmesan, plus more for garnish
 * 1/4 cup freshly chopped parsley, plus more for garnish
 * 1 large egg, beaten
-* 1 tsp dried oregano
-* 1/2 tsp crushed red pepper flakes
-* 1 (28-oz.) can crushed tomatoes
-* 1 tsp granulated sugar
-* 3 tbsp. extra-virgin olive oil, divided
+* 1 teaspoon dried oregano
+* 1/2 teaspoon crushed red pepper flakes
+* 1 (28-oz) can crushed tomatoes
+* 1 teaspoon granulated sugar
+* 3 tablespoons extra-virgin olive oil, divided
 * Kosher salt
 * Freshly ground black pepper
 
@@ -197,13 +197,13 @@ rice if desired.
 * 1 cup instant brown rice
 * 1/4 cup fresh lemon juice OR 1/4 cup jarred lime juice
 * 1/2 cup plain, fat-free yogurt
-* 3 clove fresh garlic (minced) OR 3 tsp. jarred, minced garlic
-* 1/4 tsp pepper
-* 1/2 tsp ground ginger
-* 1/2 tsp ground cumin
-* 1/2 tsp paprika
+* 3 clove fresh garlic (minced) OR 3 teaspoon. jarred, minced garlic
+* 1/4 teaspoon pepper
+* 1/2 teaspoon ground ginger
+* 1/2 teaspoon ground cumin
+* 1/2 teaspoon paprika
 * 1 lb boneless, skinless chicken breasts or tenderloins
-* 1/2 tsp turmeric
+* 1/2 teaspoon turmeric
 
 **Directions**
 1. Preheat oven to 400 degrees.
@@ -280,18 +280,18 @@ rice if desired.
 ## 💪 Healthy Greek Turkey Burgers with Tzatziki
 **Ingredients**
 * **Burger Ingredients:**
-    * 1/2 tsp dried oregano
-    * 1/2 tsp salt
-    * 1/2 tsp pepper
+    * 1/2 teaspoon dried oregano
+    * 1/2 teaspoon salt
+    * 1/2 teaspoon pepper
     * 1/4 red onion, diced small
-    * 1 1/4 pounds lean ground turkey breast
+    * 1-1/4 pounds lean ground turkey breast
     * 1 cup fresh spinach, chopped small
     * 1/4 cup crumbled feta cheese
     * 2 teaspoons olive oil
-    * 1 tablespoon chopped fresh dill, or 1 tsp dried
+    * 1 tablespoon chopped fresh dill, or 1 teaspoon dried
 * **Tzatziki Sauce Ingredients:**
     * 2 cloves garlic, minced
-    * 1/8 tsp salt
+    * 1/8 teaspoon salt
     * 1/2 cup nonfat Greek style yogurt
     * 2 teaspoons olive oil
     * 2 teaspoons fresh lemon juice
@@ -306,8 +306,8 @@ rice if desired.
 
 ## 🥗 Healthy Tzatziki Sauce Recipe
 **Ingredients**
-* 1/4 tsp pepper
-* 1 tsp salt
+* 1/4 teaspoon pepper
+* 1 teaspoon salt
 * 2 cloves minced garlic
 * 1 cup english cucumber, deseeded + diced very small
 * 1/3 cup lemon juice
@@ -327,7 +327,7 @@ rice if desired.
 * 1/2 teaspoon chopped fresh rosemary
 * 4 (6-ounce) skinless, boneless chicken breasts
 * Cooking spray
-* Goat cheese, 1/4 cup (2 ounces)
+* 1/4 cup (2 ounces) Goat cheese
 
 **Directions**
 1. Preheat oven to 400 degrees.
@@ -389,8 +389,8 @@ rice if desired.
 
 **Directions**
 1. Cook couscous in a medium saucepan according to package directions. Fluff with a fork and set aside.
-2. Meanwhile, whisk tahini, water, lemon juice, 1 Tbsp. oil, salt, pepper, and crushed red pepper in a small bowl until well blended; set aside.
-3. Heat the remaining 1 Tbsp. oil in a large nonstick skillet over medium-high heat. Add garlic and cook until fragrant (about 30 seconds). Add mushrooms and bell pepper; cook until the mushrooms release their liquid (about 3 minutes).
+2. Meanwhile, whisk tahini, water, lemon juice, 1 tablespoons. oil, salt, pepper, and crushed red pepper in a small bowl until well blended; set aside.
+3. Heat the remaining 1 tablespoons. oil in a large nonstick skillet over medium-high heat. Add garlic and cook until fragrant (about 30 seconds). Add mushrooms and bell pepper; cook until the mushrooms release their liquid (about 3 minutes).
 4. Stir in coleslaw mix and spinach; continue cooking, stirring, until the spinach wilts (about 2 minutes). Stir in chicken, the couscous, and the tahini sauce; cook until heated through (2 to 4 minutes).
 5. Sprinkle with almonds, feta, parsley, and lemon zest. Serve with lemon wedges, if desired.
 
@@ -401,7 +401,7 @@ rice if desired.
 * 1/2 small onion, chopped
 * 1/4 cup crumbled feta cheese
 * 2 cups lightly packed baby spinach leaves, coarsely chopped
-* 1 tablespoon chopped fresh dill, or 1 tsp dried
+* 1 tablespoon chopped fresh dill, or 1 teaspoon dried
 * 1/2 teaspoon freshly ground black pepper
 * 1 1/4 pounds lean ground turkey breast
 * 1/4 teaspoon salt
@@ -433,14 +433,14 @@ rice if desired.
 * 1/2 teaspoon garlic salt
 * 3/4 teaspoon dried oregano
 * 3/4 teaspoon crushed red pepper flakes
-* 1 1/2 teaspoons Italian seasoning
+* 1-1/2 teaspoons Italian seasoning
 * 1/2 teaspoon sea salt
 * 1/2 teaspoon pepper
 * 1/2 teaspoon onion
 * 1/2 teaspoon garlic
 * 1/2 teaspoon salt
 * 1/2 teaspoon pepper
-* 1 1/2 tablespoons Worcestershire sauce
+* 1-1/2 tablespoons Worcestershire sauce
 * 1/4 cup grated Parmesan cheese
 
 **Directions**
@@ -470,7 +470,7 @@ rice if desired.
 
 ## 🧅 Southwest Shepherd's Pie with Mashed Cauliflower Cheddar & Bacon
 **Ingredients**
-* 1 tbsp chili powder
+* 1 tablespoons chili powder
 * 2 cloves garlic, minced
 * 1/4 cup corn kernels, fresh, frozen, or canned
 * 1 tablespoon jalapeño, minced
@@ -550,17 +550,17 @@ rice if desired.
 * 1 cup diced bell peppers (optional)
 * 1/2 cup diced pineapple (optional)
 * 1/2 cup diced white onion (optional)
-* 24oz chicken breast (2 chicken breasts)
+* 24 oz chicken breast (2 chicken breasts)
 * 3/4 cup white rice (Dry)
 * Garlic salt
 * Sesame seeds (optional)
 * **Sauce:**
     * 1/2 cup chicken bone broth
-    * 2 Tbsps ketchup (No Sugar Added)
-    * 2 Tbsps soy sauce
-    * 1 Tbsp corn starch (Mixed With Water)
+    * 2 tablespoonss ketchup (No Sugar Added)
+    * 2 tablespoonss soy sauce
+    * 1 tablespoons corn starch (Mixed With Water)
     * 1/4 cup light brown sugar
-    * 3 Tbsps rice vinegar
+    * 3 tablespoonss rice vinegar
 
 **Directions**
 1. Dice chicken breasts into 1 inch cubes.
@@ -597,7 +597,7 @@ rice if desired.
 * 2/3 cup firmly packed brown sugar
 * 2 tablespoons chili powder
 * 1 1/4 pounds boneless, skinless chicken breasts (about 4 breasts)
-* 1 (1-pound) package sliced bacon
+* 1 (1 pound) package sliced bacon
 
 **Directions**
 1. Preheat oven to 350 degrees F.
@@ -612,7 +612,7 @@ rice if desired.
 * 2 containers (6 oz each) Yoplait Original red raspberry yogurt
 * 2 cups boiling water
 * 2 cups frozen sweetened raspberries, thawed
-* 1 1/4 cups cold water
+* 1-1/4 cups cold water
 
 **Directions**
 1. Move oven rack to lowest position. Heat oven to 350 degrees F.
@@ -662,9 +662,9 @@ Refrigerate gelatin mixture about 15 minutes or until thickened but not set.
 
 ## 🌶️ Stuffed Poblano Peppers
 **Ingredients**
-* 1 15-oz can black beans, rinsed and drained
+* 1 - 15 oz can black beans, rinsed and drained
 * 1/2 cup corn kernels
-* 1 16-oz jar salsa
+* 1 - 16-oz jar salsa
 * 3 oz cotija cheese, crumbled
 * 4 oz sharp cheddar cheese, shredded
 * 6 poblano peppers
