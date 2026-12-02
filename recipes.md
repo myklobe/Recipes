@@ -6,7 +6,7 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 * [Bread Maker Bread](#-the-best-bread-maker-bread)
 * [Bread Maker Cinnamon Bread](#-bread-maker-cinnamon-bread)
 * [Apricot-Glazed Chicken with Spring Vegetables](#-apricot-glazed-chicken-with-spring-vegetables)
-* [Baked Honey Garlic Chicken Recipe](#-baked-honey-garlic-chicken-recipe)
+* [Baked Honey Garlic Chicken](#-baked-honey-garlic-chicken)
 * [Baked Turkey Meatballs](#-baked-turkey-meatballs)
 * [Broiled Tilapia with Mustard-Chive Sauce](#-broiled-tilapia-with-mustard-chive-sauce)
 * [Cheddar Potatoes au Gratin With Ham](#-cheddar-potatoes-au-gratin-with-ham)
@@ -15,7 +15,7 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 * [Ground Beef and Broccoli](#-ground-beef-and-broccoli)
 * [Ground Turkey Stuffed Peppers](#-ground-turkey-stuffed-peppers)
 * [Healthy Greek Turkey Burgers with Tzatziki](#-healthy-greek-turkey-burgers-with-tzatziki)
-* [Healthy Tzatziki Sauce Recipe](#-healthy-tzatziki-sauce-recipe)
+* [Healthy Tzatziki Sauce](#-healthy-tzatziki-sauce)
 * [Herbed Stuffed Chicken Breasts](#-herbed-stuffed-chicken-breasts)
 * [Lemon Garlic Tilapia](#-lemon-garlic-tilapia)
 * [Lemon-Grilled Chicken Breasts](#-lemon-grilled-chicken-breasts)
@@ -102,7 +102,7 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 4. Reduce the heat to medium and melt the remaining 1 tablespoon butter in the skillet. Add the asparagus, snow peas and 1/4 teaspoon salt. Cover and cook until the vegetables are crisp-tender (about 3 minutes).
 5. Return the chicken to the skillet along with the apricot preserves, mustard, scallions, tarragon and lemon zest. Simmer, tossing, until the preserves are melted and the chicken and vegetables are glazed; season with salt and pepper.
 
-## 🍯 Baked Honey Garlic Chicken Recipe
+## 🍯 Baked Honey Garlic Chicken
 **Ingredients**
 * 1-1/2 lbs chicken breasts boneless, skinless, diced into 1 inch cubes
 * 1/3 cup honey
@@ -304,7 +304,7 @@ rice if desired.
 4. Spray a nonstick grill pan with cooking spray and heat over medium-high heat, or prepare the grill. Grill the patties until cooked through (about 5 minutes per side).
 5. To serve, place a burger on the bottom half of each bun, top with about 2 tablespoons of yogurt sauce, then 2 or 3 cucumber slices and a lettuce leaf. Top with the other half of the bun and serve.
 
-## 🥗 Healthy Tzatziki Sauce Recipe
+## 🥗 Healthy Tzatziki Sauce
 **Ingredients**
 * 1/4 teaspoon pepper
 * 1 teaspoon salt
