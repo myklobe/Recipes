@@ -5,6 +5,7 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 ## 📜 Table of Contents
 * [Bread Maker Bread](#-the-best-bread-maker-bread)
 * [Bread Maker Cinnamon Bread](#-bread-maker-cinnamon-bread)
+* [Air Fried Chicken Tenders No Egg](#-air-fried-chicken-tenders-no-egg)
 * [Apricot-Glazed Chicken with Spring Vegetables](#-apricot-glazed-chicken-with-spring-vegetables)
 * [Baked Honey Garlic Chicken](#-baked-honey-garlic-chicken)
 * [Baked Turkey Meatballs](#-baked-turkey-meatballs)
@@ -71,6 +72,28 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 3. Place yeast and salt on top of flour
 4. Run entire cycle in bread maker
 5. Let cool for 10 minutes before slicing
+
+## 🍗 Air Fried Chicken Tenders No Egg
+**Ingredients**
+* 1-1/4 - 1-1/2 lbs chicken tenders (about 12 pieces)
+* 1/2 cup all purpose flour
+* 1/2 cup water
+* 1/2 cup classic breadcrumbs
+* 1/2 cup panko breadcrumbs
+* 1/2 teaspoon salt
+* 1/4 teaspoon black pepper
+* 1 teaspoon garlic powder
+* 1/4 teaspoon paprika
+* Olive oil spray
+
+**Directions**
+1. Preheat air fryer to 400F.
+2. Prep the bowl. Whisk the flour and water in one shallow bowl until smooth.
+3. In a second bowl, mix the breadcrumbs, salt, pepper, garlic powder, and paprika.
+4. Coat the chicken in the flour and water mix, let excess drip off, then press into the breadcrumb mix so it coats the chicken evenly.
+5. Arrange the coated tenders in the air fryer basket in a single later without overlapping.
+6. Spray the tenders with the Olive oil spray.
+7. Cook for 6 minutes, flip the tenders over, spray other side with Olive oil spray, and finish cooking for another 6 minutes.
 
 ## 🍗 Apricot-Glazed Chicken with Spring Vegetables
 **Ingredients**
