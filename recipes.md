@@ -32,7 +32,6 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 * [Sweet and Sour Chicken](#-sweet-and-sour-chicken)
 * [Sweet and Sour Chicken Rice Bowl](#-sweet-and-sour-chicken-rice-bowl)
 * [Sweet Chicken Bacon Wraps](#-sweet-chicken-bacon-wraps)
-* [Turkey and Beef Meatloaf with Cranberry Glaze](#-turkey-and-beef-meatloaf-with-cranberry-glaze)
 * [Turkey Meatballs with Quick And Spicy Tomato Sauce and Whole-Wheat Spaghetti](#-turkey-meatballs-with-quick-and-spicy-tomato-sauce-and-whole-wheat-spaghetti)
 * [Zesty Grilled Tilapia](#-zesty-grilled-tilapia)
 * [Easy Raspberry Trifle](#-easy-raspberry-trifle)
