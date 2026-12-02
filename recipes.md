@@ -10,6 +10,7 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 * [Baked Turkey Meatballs](#-baked-turkey-meatballs)
 * [Broiled Tilapia with Mustard-Chive Sauce](#-broiled-tilapia-with-mustard-chive-sauce)
 * [Cheddar Potatoes au Gratin With Ham](#-cheddar-potatoes-au-gratin-with-ham)
+* [Chicken Tamale Casserole](#-chicken-tamale-casserole)
 * [Citrus Chicken](#-citrus-chicken)
 * [Green Beans Almondine](#-green-beans-almondine)
 * [Ground Beef and Broccoli](#-ground-beef-and-broccoli)
@@ -23,6 +24,7 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 * [My Big Fat Greek Burgers](#-my-big-fat-greek-burgers)
 * [Meatball Nirvana](#-meatball-nirvana)
 * [Oven Roasted Potatoes](#-oven-roasted-potatoes)
+* [Raspberry Trifle](#-raspberry-trifle)
 * [Shepherd's Pie](#-shepherds-pie)
 * [Shepherd's Pie with Mashed Cauliflower Cheddar & Bacon](#-southwest-shepherds-pie-with-mashed-cauliflower-cheddar--bacon)
 * [Spicy Burgers](#-spicy-burgers)
@@ -32,8 +34,6 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 * [Sweet and Sour Chicken](#-sweet-and-sour-chicken)
 * [Sweet and Sour Chicken Rice Bowl](#-sweet-and-sour-chicken-rice-bowl)
 * [Sweet Chicken Bacon Wraps](#-sweet-chicken-bacon-wraps)
-* [Raspberry Trifle](#-raspberry-trifle)
-* [Chicken Tamale Casserole](#-chicken-tamale-casserole)
 
 ***
 
