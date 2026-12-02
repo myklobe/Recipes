@@ -29,7 +29,6 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 * [Spicy Chipotle Turkey Burgers](#%EF%B8%8F-spicy-chipotle-turkey-burgers)
 * [Stuffed and Wrapped Chicken Breast](#-stuffed-and-wrapped-chicken-breast)
 * [Stuffed Poblano Peppers](#%EF%B8%8F-stuffed-poblano-peppers)
-* [Stuffed and Wrapped Chicken Breast](#-stuffed-and-wrapped-chicken-breast-2)
 * [Sweet and Sour Chicken](#-sweet-and-sour-chicken)
 * [Sweet and Sour Chicken Rice Bowl](#-sweet-and-sour-chicken-rice-bowl)
 * [Sweet Chicken Bacon Wraps](#-sweet-chicken-bacon-wraps)
