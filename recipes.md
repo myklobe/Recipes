@@ -32,8 +32,7 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 * [Sweet and Sour Chicken](#-sweet-and-sour-chicken)
 * [Sweet and Sour Chicken Rice Bowl](#-sweet-and-sour-chicken-rice-bowl)
 * [Sweet Chicken Bacon Wraps](#-sweet-chicken-bacon-wraps)
-* [Zesty Grilled Tilapia](#-zesty-grilled-tilapia)
-* [Easy Raspberry Trifle](#-easy-raspberry-trifle)
+* [Raspberry Trifle](#-raspberry-trifle)
 * [Chicken Tamale Casserole](#-chicken-tamale-casserole)
 
 ***
@@ -597,7 +596,7 @@ rice if desired.
 3. Stir together brown sugar and chili powder. Dredge wrapped chicken in mixture.
 4. Coat a rack and broiler pan with nonstick cooking spray. Place chicken wrap on rack in broiler pan. Bake 350 for 30 to 35 minutes or until bacon is crisp.
 
-## 🍰 Easy Raspberry Trifle
+## 🍰 Raspberry Trifle
 **Ingredients**
 * 1 box Betty Crocker white angel food cake mix
 * 1 box (8-serving size) sugar-free raspberry-flavored gelatin
