@@ -23,7 +23,6 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 * [My Big Fat Greek Burgers](#-my-big-fat-greek-burgers)
 * [Meatball Nirvana](#-meatball-nirvana)
 * [Oven Roasted Potatoes](#-oven-roasted-potatoes)
-* [Pineapple Grilled Chicken](#-pineapple-grilled-chicken)
 * [Roasted Broccoli and Walnuts](#-roasted-broccoli-and-walnuts)
 * [Shepherd's Pie](#-shepherds-pie)
 * [Shepherd's Pie with Mashed Cauliflower Cheddar & Bacon](#-southwest-shepherds-pie-with-mashed-cauliflower-cheddar--bacon)
