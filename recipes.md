@@ -26,7 +26,7 @@ This collection features a variety of main dishes, sides, and dessert recipes. U
 * [Shepherd's Pie](#-shepherds-pie)
 * [Shepherd's Pie with Mashed Cauliflower Cheddar & Bacon](#-southwest-shepherds-pie-with-mashed-cauliflower-cheddar--bacon)
 * [Spicy Burgers](#-spicy-burgers)
-* [Spicy Chipotle Turkey Burgers](#-spicy-chipotle-turkey-burgers)
+* [Spicy Chipotle Turkey Burgers](#%EF%B8%8F-spicy-chipotle-turkey-burgers)
 * [Stuffed and Wrapped Chicken Breast](#-stuffed-and-wrapped-chicken-breast)
 * [Stuffed Poblano Peppers](#-stuffed-poblano-peppers)
 * [Stuffed and Wrapped Chicken Breast](#-stuffed-and-wrapped-chicken-breast-2)
